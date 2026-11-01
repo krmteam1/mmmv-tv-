@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>MMMV TV AO VIVO</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1 class="logo">MMMV <span>TV</span> AO VIVO</h1>
+      <!-- Botão de Doação -->
+      <a href="https://livepix.gg/tvkrm" target="_blank" class="donate-btn">
+        ☕ PAGUE ME UM CAFÉ
+      </a>
+    </div>
+    
+    <div class="controls">
+      <select id="countryFilter">
+        <option value="all">🌍 Todos os Países</option>
+      </select>
+      <input id="search" type="search" placeholder="🔍 Buscar canal..." />
+    </div>
+  </header>
+
+  <main>
+    <aside id="channelList">
+      <p class="hint">Carregando canais, aguarde...</p>
+    </aside>
+
+    <section id="playerSection">
+      <div id="playerWrapper">
+        <video id="video" controls playsinline webkit-playsinline></video>
+        <div id="nowPlaying">
+            <span id="nowPlayingText">Nenhum canal selecionado</span>
+            <button id="fsBtn" class="fs-btn" title="Tela Cheia">⛶</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
